@@ -1,0 +1,4 @@
+Method,Input,Threshold,Test_Acc_%,Test_AUC,Test_EER_%,Test_Real_Caught_%,Test_Fake_Caught_%,DeepVoice_Acc_%,DeepVoice_AUC,DeepVoice_Fake_Caught_%
+Method 1: MFCC (40-D) + LogReg,16kHz MFCC Stats,0.85,78.59,0.8984,15.62,96.5,60.7,12.5,0.7701,0.0
+Method 2: 2D CNN (Log-Mel),3s 16kHz Log-Mel,0.83,91.05,0.9626,8.41,99.7,82.4,26.56,0.8951,16.1
+Method 3: RawNet-Lite (1D+BiGRU),3s 16kHz Raw Wave,0.565,89.91,0.9597,10.47,92.5,87.3,28.12,0.7969,17.9

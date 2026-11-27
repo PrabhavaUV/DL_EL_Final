@@ -1,0 +1,22 @@
+=== METHOD 3: RAWNET-LITE (1D RESNET + BIGRU ON RAW WAVEFORMS) ===
+Sampling rate: 16000 Hz | Clip length: 3.0s (48000 raw samples)
+Calibrated threshold: 0.5650 | Params: 227,745
+
+--- VALIDATION (n=4000) ---
+Accuracy: 97.75% | F1: 0.9776 | AUC: 0.9975 | EER: 2.25%
+Real caught: 97.5% | Fake caught: 98.0%
+  Source [adarsh_deepfake]: n=287 | Acc=81.9% | F1=0.823
+  Source [elevenlabs_respeech]: n=47 | Acc=78.7% | F1=0.881
+  Source [in_the_wild]: n=3666 | Acc=99.2% | F1=0.992
+
+--- HELD-OUT TEST (n=3162) ---
+Accuracy: 89.91% | F1: 0.8964 | AUC: 0.9597 | EER: 10.47%
+Real caught: 92.5% | Fake caught: 87.3%
+  Source [adarsh_deepfake]: n=266 | Acc=79.3% | F1=0.863
+  Source [elevenlabs_respeech]: n=60 | Acc=80.0% | F1=0.889
+  Source [in_the_wild]: n=2836 | Acc=91.1% | F1=0.902
+
+--- UNSEEN DEEP-VOICE (n=64) ---
+Accuracy: 28.12% | F1: 0.3030 | AUC: 0.7969 | EER: 36.61%
+Real caught: 100.0% | Fake caught: 17.9%
+  Source [deep_voice]: n=64 | Acc=28.1% | F1=0.303

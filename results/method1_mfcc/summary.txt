@@ -1,0 +1,22 @@
+=== METHOD 1: MFCC (40-D) + LOGISTIC REGRESSION ===
+Sampling rate: 16000 Hz | Features: 20 MFCC means + 20 MFCC stds
+Calibrated threshold: 0.8500
+
+--- VALIDATION (n=4000) ---
+Accuracy: 93.60% | F1: 0.9348 | AUC: 0.9719 | EER: 7.10%
+Real caught: 95.5% | Fake caught: 91.8%
+  Source [adarsh_deepfake]: n=287 | Acc=58.9% | F1=0.433
+  Source [elevenlabs_respeech]: n=47 | Acc=21.3% | F1=0.351
+  Source [in_the_wild]: n=3666 | Acc=97.2% | F1=0.972
+
+--- HELD-OUT TEST (n=3162) ---
+Accuracy: 78.59% | F1: 0.7393 | AUC: 0.8984 | EER: 15.62%
+Real caught: 96.5% | Fake caught: 60.7%
+  Source [adarsh_deepfake]: n=266 | Acc=41.0% | F1=0.468
+  Source [elevenlabs_respeech]: n=60 | Acc=16.7% | F1=0.286
+  Source [in_the_wild]: n=2836 | Acc=83.4% | F1=0.789
+
+--- UNSEEN DEEP-VOICE (n=64) ---
+Accuracy: 12.50% | F1: 0.0000 | AUC: 0.7701 | EER: 26.79%
+Real caught: 100.0% | Fake caught: 0.0%
+  Source [deep_voice]: n=64 | Acc=12.5% | F1=0.000

@@ -1,0 +1,22 @@
+=== METHOD 2: 2D CNN (LOG-MEL SPECTROGRAM) ===
+Sampling rate: 16000 Hz | Clip length: 3.0s (48000 samples) | Mel: 128 bins
+Calibrated threshold: 0.8300 | Params: 97,521
+
+--- VALIDATION (n=4000) ---
+Accuracy: 98.42% | F1: 0.9840 | AUC: 0.9967 | EER: 1.93%
+Real caught: 99.8% | Fake caught: 97.0%
+  Source [adarsh_deepfake]: n=287 | Acc=86.4% | F1=0.853
+  Source [elevenlabs_respeech]: n=47 | Acc=53.2% | F1=0.694
+  Source [in_the_wild]: n=3666 | Acc=99.9% | F1=0.999
+
+--- HELD-OUT TEST (n=3162) ---
+Accuracy: 91.05% | F1: 0.9020 | AUC: 0.9626 | EER: 8.41%
+Real caught: 99.7% | Fake caught: 82.4%
+  Source [adarsh_deepfake]: n=266 | Acc=77.1% | F1=0.841
+  Source [elevenlabs_respeech]: n=60 | Acc=63.3% | F1=0.776
+  Source [in_the_wild]: n=2836 | Acc=92.9% | F1=0.917
+
+--- UNSEEN DEEP-VOICE (n=64) ---
+Accuracy: 26.56% | F1: 0.2769 | AUC: 0.8951 | EER: 23.21%
+Real caught: 100.0% | Fake caught: 16.1%
+  Source [deep_voice]: n=64 | Acc=26.6% | F1=0.277

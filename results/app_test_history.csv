@@ -1,0 +1,2 @@
+timestamp,source,duration_sec,clip_hash,primary_detector,primary_verdict,primary_prob_fake_%,m1_prob_%,m1_th,m1_verdict,m2_prob_%,m2_th,m2_verdict,m3_prob_%,m3_th,m3_verdict,avg3_prob_%,avg3_verdict,avg_dl_prob_%,avg_dl_verdict,vote_fake_count,vote_verdict
+2026-11-27 22:45:21,Microphone Recording,7.02,b528aab027,Method 3: RawNet-Lite (1D+BiGRU),REAL,42.6,37.25,0.85,REAL,92.75,0.83,FAKE,42.6,0.565,REAL,57.53,REAL,67.68,REAL,1,REAL
