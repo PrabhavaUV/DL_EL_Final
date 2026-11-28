@@ -1,0 +1,16 @@
+=== STEP 2 POST-PROCESSING: RAWBOOST STACKING & UNSUPERVISED ADAPTATION ===
+Stacked (M1+M2-RB+M3-RB) LogReg weights (M1, M2-RB, M3-RB): [0.177, 0.661, 1.459]
+Stacked (M2-RB+M3-RB)    LogReg weights (M2-RB, M3-RB)    : [0.672, 1.529]
+
+                  System  Val_Th  Test_Acc%  Test_AUC  Test_EER%  DV_AUC  DV_EER%  DV_Fixed_Acc%  DV_GMM_Th  DV_GMM_Acc% DV_GMM_R/F%  DV_Otsu_Acc%  DV_OracleEER_Acc%
+M1: MFCC + LogReg (Base)   0.850      78.59    0.8984      15.62  0.7701    26.79          12.50      0.251        51.56       88/46         50.00              71.88
+ M2-RB: SmallCNN2D (+RB)   0.835      92.47    0.9581       8.73  0.9509     6.25          53.12      0.034        95.31      62/100         68.75              98.44
+M3-RB: RawNet-Lite (+RB)   0.575      88.96    0.9516      11.13  0.8772    15.18          31.25      0.266        84.38       75/86         60.94              82.81
+   Avg All 3 (Platt Cal)   0.340      92.66    0.9545       9.14  0.9375    24.11          42.19      0.177        65.62      100/61         54.69              76.56
+ Avg M2-RB+M3-RB (Platt)   0.470      91.97    0.9613       9.08  0.9330    24.11          40.62      0.062        85.94       75/88         53.12              76.56
+   Avg M2-RB+M3-RB (Iso)   0.430      91.59    0.9609       8.89  0.9397    22.32          48.44      0.000        89.06      12/100         59.38              79.69
+Stacked (M1+M2-RB+M3-RB)   0.605      92.54    0.9602       8.29  0.9598     7.14          39.06      0.045        81.25       88/80         53.12              96.88
+   Stacked (M2-RB+M3-RB)   0.640      92.28    0.9630       7.81  0.9598     7.14          39.06      0.048        85.94       88/86         54.69              96.88
+
+Note: DV_GMM and DV_Otsu use ONLY unlabeled deep_voice scores (zero labels).
+      DV_OracleEER_Acc% is a labeled upper-bound reference only.

@@ -1,0 +1,22 @@
+=== METHOD 3 (RAWBOOST + MU-LAW): RAWNET-LITE (1D+BIGRU) ===
+Sampling rate: 16000 Hz | Clip length: 3.0s (48000 samples) | Aug: RawBoost + mu-law
+Calibrated threshold: 0.5750 | Params: 227,745
+
+--- VALIDATION (n=4000) ---
+Accuracy: 97.20% | F1: 0.9717 | AUC: 0.9962 | EER: 3.03%
+Real caught: 98.3% | Fake caught: 96.1%
+  Source [adarsh_deepfake]: n=287 | Acc=76.7% | F1=0.751
+  Source [elevenlabs_respeech]: n=47 | Acc=48.9% | F1=0.657
+  Source [in_the_wild]: n=3666 | Acc=99.4% | F1=0.994
+
+--- HELD-OUT TEST (n=3162) ---
+Accuracy: 88.96% | F1: 0.8859 | AUC: 0.9516 | EER: 11.13%
+Real caught: 92.2% | Fake caught: 85.7%
+  Source [adarsh_deepfake]: n=266 | Acc=72.2% | F1=0.804
+  Source [elevenlabs_respeech]: n=60 | Acc=65.0% | F1=0.788
+  Source [in_the_wild]: n=2836 | Acc=91.0% | F1=0.902
+
+--- UNSEEN DEEP-VOICE (n=64) ---
+Accuracy: 31.25% | F1: 0.3529 | AUC: 0.8772 | EER: 15.18%
+Real caught: 100.0% | Fake caught: 21.4%
+  Source [deep_voice]: n=64 | Acc=31.2% | F1=0.353

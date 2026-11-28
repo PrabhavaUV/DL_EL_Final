@@ -1,0 +1,17 @@
+=== STEP 1: CALIBRATION, STACKING & UNSUPERVISED THRESHOLD ADAPTATION ===
+Stacked (M1+M2+M3) LogReg weights (M1, M2, M3): [np.float64(0.136), np.float64(0.595), np.float64(1.517)]
+Stacked (M2+M3)    LogReg weights (M2, M3)    : [np.float64(0.614), np.float64(1.537)]
+
+                    System  Val_Th  Test_Acc%  Test_AUC  Test_EER%  DV_AUC  DV_Fixed_Acc%  DV_GMM_Th  DV_GMM_Acc% DV_GMM_R/F%  DV_Otsu_Th  DV_Otsu_Acc% DV_Otsu_R/F%  DV_OracleEER_Acc%
+   M1: MFCC + LogReg (Raw)   0.850      78.59    0.8984      15.62  0.7701          12.50      0.251        51.56       88/46       0.259         50.00        88/45              71.88
+      M2: SmallCNN2D (Raw)   0.830      91.05    0.9626       8.41  0.8951          26.56      0.037        76.56       88/75       0.350         40.62       100/32              78.12
+     M3: RawNet-Lite (Raw)   0.565      89.91    0.9597      10.47  0.7969          28.12      0.278        64.06       75/62       0.318         59.38        75/57              64.06
+M2: SmallCNN2D (Platt Cal)   0.700      91.05    0.9626       8.41  0.8951          26.56      0.019        76.56       88/75       0.303         39.06       100/30              78.12
+     Avg All 3 (Platt Cal)   0.370      92.66    0.9590       9.17  0.8683          25.00      0.113        57.81      100/52       0.173         50.00       100/43              62.50
+     Avg M2+M3 (Platt Cal)   0.455      91.87    0.9664       8.67  0.8728          25.00      0.041        71.88       75/71       0.246         50.00       100/43              59.38
+  Avg M2+M3 (Isotonic Cal)   0.460      91.94    0.9666       8.92  0.8627          26.56      0.081        60.94       88/57       0.252         43.75       100/36              71.88
+ Stacked LogReg (M1+M2+M3)   0.525      92.44    0.9672       8.00  0.8862          26.56      0.113        48.44       88/43       0.312         40.62       100/32              70.31
+    Stacked LogReg (M2+M3)   0.385      92.50    0.9696       8.03  0.8839          35.94      0.117        50.00       88/45       0.292         45.31       100/38              68.75
+
+Note: DV_GMM and DV_Otsu thresholds use ONLY unlabeled deep_voice scores (zero labels).
+      DV_OracleEER_Acc% is a labeled upper-bound reference only.

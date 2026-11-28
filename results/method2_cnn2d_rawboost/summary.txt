@@ -1,0 +1,22 @@
+=== METHOD 2 (RAWBOOST + MU-LAW): 2D CNN (LOG-MEL) ===
+Sampling rate: 16000 Hz | Clip length: 3.0s (48000 samples) | Aug: RawBoost + mu-law
+Calibrated threshold: 0.8350 | Params: 97,521
+
+--- VALIDATION (n=4000) ---
+Accuracy: 97.97% | F1: 0.9797 | AUC: 0.9972 | EER: 2.28%
+Real caught: 98.2% | Fake caught: 97.7%
+  Source [adarsh_deepfake]: n=287 | Acc=81.2% | F1=0.815
+  Source [elevenlabs_respeech]: n=47 | Acc=63.8% | F1=0.779
+  Source [in_the_wild]: n=3666 | Acc=99.7% | F1=0.997
+
+--- HELD-OUT TEST (n=3162) ---
+Accuracy: 92.47% | F1: 0.9205 | AUC: 0.9581 | EER: 8.73%
+Real caught: 97.8% | Fake caught: 87.2%
+  Source [adarsh_deepfake]: n=266 | Acc=73.7% | F1=0.821
+  Source [elevenlabs_respeech]: n=60 | Acc=68.3% | F1=0.812
+  Source [in_the_wild]: n=2836 | Acc=94.7% | F1=0.940
+
+--- UNSEEN DEEP-VOICE (n=64) ---
+Accuracy: 53.12% | F1: 0.6341 | AUC: 0.9509 | EER: 6.25%
+Real caught: 100.0% | Fake caught: 46.4%
+  Source [deep_voice]: n=64 | Acc=53.1% | F1=0.634
