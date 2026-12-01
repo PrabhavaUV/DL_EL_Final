@@ -1,0 +1,10 @@
+torch>=2.4
+numpy
+pandas
+scipy
+scikit-learn
+librosa
+soundfile
+matplotlib
+joblib
+streamlit>=1.40
